@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PeekShield – Screen Share Privacy, Blur & PIN Lock for WhatsApp Web</title>
+<meta name="description" content="Free Chrome extension: blur WhatsApp Web messages, names and photos from onlookers and during screen sharing. Hover to reveal, PIN lock, no data collected.">
+<meta property="og:title" content="PeekShield – Privacy shield for WhatsApp Web">
+<meta property="og:description" content="Blur WhatsApp Web messages, names and photos. Hover to reveal. Free, no data collected.">
+<meta property="og:image" content="https://peekshield.github.io/hero.png">
+<link rel="icon" href="icon128.png">
+<link rel="stylesheet" href="style.css">
+<style>
+  .hero { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center; margin-top: 12px; }
+  @media (min-width: 900px) { .hero { grid-template-columns: 1fr 1.15fr; } }
+  .hero img { width: 100%; border-radius: 16px; border: 1px solid var(--border); box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+  .cta { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+  .chips span { background: var(--card); border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; font-size: 14px; color: var(--muted); }
+  .chips b { color: var(--hi); margin-right: 4px; }
+  .lang { margin-top: 28px; display: grid; gap: 10px; }
+  .lang p { margin: 0; color: var(--muted); font-size: 15px; }
+  .lang strong { color: var(--text); }
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="index.html"><img src="icon128.png" alt="">PeekShield</a>
+  <nav><a href="#features">Features</a><a href="privacy.html">Privacy</a><a href="mailto:peekshield.support@gmail.com">Contact</a></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <h1>A <em>privacy shield</em> for WhatsApp Web</h1>
+      <p class="lead">Blur your messages, chat previews, photos, names and profile pictures so people around you can't read your screen. Hover to reveal – move away and it's hidden again.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://chromewebstore.google.com/detail/kegfpmcklekgpedleoacnpcpbeohdfff">Add to Chrome – it's free</a>
+      </div>
+      <div class="chips">
+        <span><b>✓</b>No data collected</span>
+        <span><b>✓</b>No ads</span>
+        <span><b>✓</b>2 permissions</span>
+      </div>
+    </div>
+    <img src="hero.png" alt="PeekShield blurring WhatsApp Web chats; one message revealed on hover">
+  </section>
+
+  <h2 id="features">Features</h2>
+  <div class="features">
+    <div><strong>Blur everything</strong><span>Messages, previews, photos, videos, stickers, names, profile photos and the typing box – each on/off.</span></div>
+    <div><strong>Hover or click to reveal</strong><span>Only what's under your mouse opens. Adjustable delay and blur strength.</span></div>
+    <div><strong>Screen sharing mode</strong><span>Alt+Shift+X: everything blurred, nothing reveals – for Zoom, Meet and Teams.</span></div>
+    <div><strong>PIN screen lock</strong><span>Lock WhatsApp Web instantly with Alt+Shift+L.</span></div>
+    <div><strong>Alt+X</strong><span>Hide or show everything with one shortcut.</span></div>
+    <div><strong>Fail-safe mode</strong><span>If WhatsApp changes its layout, the area is blurred – never exposed.</span></div>
+  </div>
+
+  <h2>Private by design</h2>
+  <p class="note">No data collection, no analytics, no ads, no network requests. PeekShield never reads, stores or sends your messages – it only changes how the page looks. Permissions: storage (your settings) and web.whatsapp.com. Read the <a href="privacy.html">privacy policy</a>.</p>
+
+  <div class="lang">
+    <p><strong>Türkçe:</strong> WhatsApp Web için gizlilik kalkanı – mesajları, isimleri ve fotoğrafları bulanıklaştırır, fareyle açılır. Ücretsiz, veri toplamaz. Eklenti Türkçe arayüzle gelir.</p>
+    <p><strong>Deutsch:</strong> Sichtschutz für WhatsApp Web – macht Nachrichten, Namen und Fotos unscharf, per Hover sichtbar. Kostenlos, keine Datenerfassung. Die Erweiterung ist auf Deutsch verfügbar.</p>
+  </div>
+</main>
+
+<footer>
+  <a href="privacy.html">Privacy</a><a href="mailto:peekshield.support@gmail.com">peekshield.support@gmail.com</a>
+  <p>PeekShield is not affiliated with, endorsed by or sponsored by WhatsApp LLC or Meta Platforms, Inc.</p>
+</footer>
+</body>
+</html>
